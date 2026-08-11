@@ -1,0 +1,24 @@
+Enter student name: 
+Aschari
+Enter daily budget: 
+500
+Enter food expense: 
+150
+Enter travel expense: 
+100
+Enter study expense: 
+100
+Enter other expense: 
+50
+
+---------- DAILY EXPENSE REPORT ----------
+Student Name      : Aschari
+Daily Budget      : 500.0
+Food Expense      : 150.0
+Travel Expense    : 100.0
+Study Expense     : 100.0
+Other Expense     : 50.0
+Total Expense     : 400.0
+Remaining Amount  : 100.0
+Budget Status     : Within Budget
+------------------------------------------

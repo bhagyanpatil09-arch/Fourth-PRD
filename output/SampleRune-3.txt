@@ -1,0 +1,24 @@
+Enter student name: 
+Priya
+Enter daily budget: 
+500
+Enter food expense: 
+200
+Enter travel expense: 
+150
+Enter study expense: 
+100
+Enter other expense: 
+150
+
+---------- DAILY EXPENSE REPORT ----------
+Student Name      : Priya
+Daily Budget      : 500.0
+Food Expense      : 200.0
+Travel Expense    : 150.0
+Study Expense     : 100.0
+Other Expense     : 150.0
+Total Expense     : 600.0
+Exceeded Amount   : 100.0
+Budget Status     : Budget Exceeded
+------------------------------------------
